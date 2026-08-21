@@ -41,3 +41,35 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# ---------------------------------------------------------------------------
+# OS / editor cruft
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# ---------------------------------------------------------------------------
+# PlatformIO / embedded C++ (e.g. demo-software/)
+# ---------------------------------------------------------------------------
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+compile_commands.json
+
+# Build output
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.d
